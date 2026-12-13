@@ -75,3 +75,5 @@ print(pixels)  # [[100. 200.]]
 ```
 
 研究原型的视线估计部分参考 GazeCapture / iTracker；模型与方法不作为本项目的原创成果。当前仓库围绕坐标处理和聚类演示展开。
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>

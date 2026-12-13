@@ -75,3 +75,5 @@ print(pixels)  # [[100. 200.]]
 ```
 
 The prototype's gaze-estimation stage references GazeCapture / iTracker. That model and method are not claimed as original work here. This repository concentrates on coordinate processing and the clustering demonstration.
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
