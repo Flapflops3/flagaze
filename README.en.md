@@ -1,6 +1,6 @@
 # FlaGaze · Visual Attention and Gaze Analysis
 
-[中文](README.md)
+[Chinese edition](README.zh-CN.md)
 
 When viewing the same visual content, where do gaze points land? Do they concentrate in one region, and how are they distributed between the left and right sides? FlaGaze originated as a gaze-analysis prototype for exploring visual attention in an ASD-related research context. Its focus is turning gaze coordinates into spatial features that can be inspected and compared.
 
