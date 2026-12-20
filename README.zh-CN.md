@@ -1,6 +1,6 @@
-# FlaGaze · 视觉注意与眼动分析
+<p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[English](README.en.md)
+# FlaGaze · 视觉注意与眼动分析
 
 观看同一段视觉内容时，注视点落在哪里、是否集中在某片区域、左右区域的分布有什么差别？FlaGaze 来自一个面向 ASD（自闭症谱系障碍）相关视觉注意研究的眼动分析原型，关注的是把注视坐标变成可以观察和比较的空间特征。
 

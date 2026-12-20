@@ -1,3 +1,5 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong> <a href="README.en.md">(extended notes)</a></p>
+
 ![FlaGaze · A detective with a magnifying glass](.github/cover.png)
 
 **FlaGaze** maps gaze coordinates to screen pixels. Run a repeatable example with 180 synthetic points, then inspect the clusters and outliers that DBSCAN finds
